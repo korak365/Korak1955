@@ -1,0 +1,74 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "imageUrl": {
+            "type": "string",
+            "description": "Resolved image URL"
+        },
+        "altText": {
+            "type": "string",
+            "description": "Alt attribute text (if present)"
+        },
+        "contextText": {
+            "type": "string",
+            "description": "Surrounding visible text providing context"
+        },
+        "pageUrl": {
+            "type": "string",
+            "description": "Page where the image was found"
+        },
+        "filename": {
+            "type": "string",
+            "description": "Suggested filename or Key-Value key (if downloaded)"
+        },
+        "mimeType": {
+            "type": "string",
+            "description": "Detected MIME type (if available)"
+        },
+        "width": {
+            "type": "integer",
+            "description": "Image width from attributes (if available)"
+        },
+        "height": {
+            "type": "integer",
+            "description": "Image height from attributes (if available)"
+        },
+        "timestamp": {
+            "type": "string",
+            "description": "When the item was collected (ISO 8601)"
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Images Overview",
+            "transformation": {
+                "fields": ["imageUrl", "altText", "contextText", "pageUrl", "mimeType"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "imageUrl": {
+                        "label": "Image URL",
+                        "format": "link"
+                    },
+                    "altText": {
+                        "label": "Alt text",
+                        "format": "text"
+                    },
+                    "contextText": {
+                        "label": "Context",
+                        "format": "text"
+                    },
+                    "mimeType": {
+                        "label": "MIME",
+                        "format": "text"
+                    },
+                    "pageUrl": {
+                        "label": "Page",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

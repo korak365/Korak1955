@@ -1,0 +1,21 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output of Multimodal Dataset Collector",
+    "properties": {
+        "overview": {
+            "type": "string",
+            "title": "Image Pairs Dataset",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "itemCount": {
+            "type": "number",
+            "title": "Total items collected",
+            "template": "{{run.usageInfo.items}}"
+        },
+        "downloadedImages": {
+            "type": "number",
+            "title": "Images downloaded to Key-Value store",
+            "template": "{{run.usageInfo.keyValueStoreEntries}}"
+        }
+    }
+}

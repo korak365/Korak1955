@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "multimodal-dataset-collector",
+    "title": "Multimodal Dataset Collector",
+    "description": "Extracts images paired with their alt-text and surrounding context for vision-language model training.",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "GitHub Copilot (copilot)"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

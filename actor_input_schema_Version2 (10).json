@@ -1,0 +1,52 @@
+{
+    "title": "Input schema for Multimodal Dataset Collector",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Pages to start crawling (site pages, article pages, image galleries).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://example.com"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of pages to crawl.",
+            "default": 200,
+            "minimum": 1,
+            "maximum": 5000
+        },
+        "downloadImages": {
+            "title": "Download Images",
+            "type": "boolean",
+            "description": "Whether to download image bytes into Key-Value Store (may use storage).",
+            "default": false
+        },
+        "minImageWidth": {
+            "title": "Minimum Image Width (px)",
+            "type": "integer",
+            "description": "Skip images with width smaller than this (best-effort; uses attributes or heuristics).",
+            "default": 0,
+            "minimum": 0
+        },
+        "allowedMimeTypes": {
+            "title": "Allowed MIME Types",
+            "type": "array",
+            "description": "Only include images whose MIME type matches one of these (if detected).",
+            "default": ["image/jpeg", "image/png", "image/webp"]
+        },
+        "includeSubpages": {
+            "title": "Include Subpages",
+            "type": "boolean",
+            "description": "Follow links found on pages (site-limited by default).",
+            "default": true
+        }
+    },
+    "required": []
+}
